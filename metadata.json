@@ -1,0 +1,7 @@
+{
+  "name": "Noventra Realty & Property Management",
+  "description": "The gold standard in North Texas property management. Leveraging institutional-grade AI for high-key property staging and predictive rental analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
